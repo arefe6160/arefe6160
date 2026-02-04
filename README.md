@@ -1,5 +1,10 @@
 ## Hi there 👋
-
+- 🔭 I work with Python, C++, HTML, and CSS.
+- 🌱 I’m currently learning Machine Learning concepts and AI automation.
+- 👯 I’m interested in open-source projects and collaborating on them.
+- 💬 Ask me about Python, C++, or basic web development.
+- 🤖 I’m interested in robotics and artificial intelligence.
+- ⚡ Fun fact: I enjoy learning how intelligent systems work and building things step by step.
 <!--
 **arefe6160/arefe6160** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

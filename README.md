@@ -1,6 +1,6 @@
 ## Hi there 👋
 My name is Aref,and I studied Computer Engineering.I’m interested in Python and Data Science.
-- 🔭 I work with Python, C++.
+- 🔭 I work with Python, C++,java.
 - 🌱 I’m currently learning Machine Learning concepts and AI automation.
 - 👯 I’m interested in open-source projects and collaborating on them.
 - 💬 Ask me about Python, C++, or basic web development.
